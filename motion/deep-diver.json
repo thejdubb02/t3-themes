@@ -1,0 +1,2 @@
+{"cycle": 9, "sprites": [{"bob": 2.2, "phase": 0}, {"bob": 2.2, "phase": 1.7}],
+ "particles": [{"kind": "rise", "from": [206, 42], "count": 3, "color": "#d2f5ff", "shape": "bubble", "size": 4, "life": 30, "window": 15}]}

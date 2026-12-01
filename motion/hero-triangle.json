@@ -1,0 +1,1 @@
+{"cycle": 9, "particles": [{"kind": "twinkle", "size": 8, "life": 18, "shape": "star", "points": [[8,42,"#ffffff"],[240,195,"#ffe27a"]]}, {"kind": "rise", "from": [200, 260], "count": 3, "color": "#c8ff9a", "shape": "glow", "size": 5, "life": 45, "window": 60, "wobble": 6}]}
