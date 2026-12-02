@@ -1,0 +1,4 @@
+{"cycle": 9, "particles": [
+ {"kind": "rise", "from": [330, 160], "count": 4, "color": "#ff8a2a", "shape": "dot", "size": 2.6, "life": 35, "window": 60, "height": 0.7, "wobble": 2},
+ {"kind": "rise", "from": [400, 210], "count": 3, "color": "#ffb347", "shape": "dot", "size": 2.2, "life": 35, "window": 60, "height": 0.7, "wobble": 2},
+ {"kind": "rise", "from": [170, 135], "count": 3, "color": "#e8e4e0", "shape": "glow", "size": 8, "life": 30, "window": 30, "height": 0.35, "wobble": 1}]}

@@ -42,7 +42,9 @@ def key_out(im: Image.Image, key: tuple[int, int, int]) -> Image.Image:
         near = max(abs(r - kr), abs(g - kg), abs(b - kb))
         if near <= TOLERANCE:
             out.append((r, g, b, 0))
-        elif near <= TOLERANCE * 3:
+        elif near <= TOLERANCE * 3 and min(r - g, b - g) > 40:
+            # Only pixels that lean towards the key are edges; a plain mid grey
+            # is also within this distance and would otherwise turn green.
             # An edge pixel: keep it, but unmix the key out of it so the
             # figure does not ship wearing a pink outline.
             f = (near - TOLERANCE) / (TOLERANCE * 2)

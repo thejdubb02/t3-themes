@@ -104,6 +104,30 @@ Sky blue on steel. Paste [`dist/floating-castle.json`](dist/floating-castle.json
 
 ![Floating Castle preview](previews/floating-castle.png)
 
+### Yak Shave
+
+Warm cream on dark brown. A tired developer shaving a very patient yak. Paste [`dist/yak-shave.json`](dist/yak-shave.json), or [`dist/animated/yak-shave.json`](dist/animated/yak-shave.json) for the animated one.
+
+![Yak Shave preview](previews/yak-shave.png)
+
+### GPU Hoard
+
+Glowing green on near-black. A smug dragon asleep on its pile of graphics cards. Paste [`dist/gpu-dragon.json`](dist/gpu-dragon.json), or [`dist/animated/gpu-dragon.json`](dist/animated/gpu-dragon.json) for the animated one.
+
+![GPU Hoard preview](previews/gpu-dragon.png)
+
+### Friendly Mask
+
+Teal on deep purple. A many-eyed cosmic blob hiding behind a tiny smiley mask. Paste [`dist/smiley-mask.json`](dist/smiley-mask.json), or [`dist/animated/smiley-mask.json`](dist/animated/smiley-mask.json) for the animated one.
+
+![Friendly Mask preview](previews/smiley-mask.png)
+
+### All Fine
+
+Fire orange on charcoal. A cat sips coffee while the servers burn. Paste [`dist/all-fine.json`](dist/all-fine.json), or [`dist/animated/all-fine.json`](dist/animated/all-fine.json) for the animated one.
+
+![All Fine preview](previews/all-fine.png)
+
 ## Make a theme
 
 - `themes/<id>.json`: the colors, in T3's theme format.

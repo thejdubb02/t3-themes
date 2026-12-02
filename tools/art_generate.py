@@ -110,6 +110,43 @@ SUBJECTS = {
         "wrapped presents over one shoulder, one hand waving. A small sprig "
         "of holly on the hat. Warm and merry."
     ),
+    "yak-shave": (
+        "An original character: a tired young software developer in a plain "
+        "brown hoodie and jeans, messy hair, dark circles under the eyes, "
+        "standing beside a huge shaggy long-haired yak and carefully running "
+        "a small electric razor along its side. A neat shaved strip shows on "
+        "the yak and tufts of cream fur drift down. The yak stands calmly with "
+        "a flat, deeply unimpressed expression. Warm browns and creams. The "
+        "person and the yak stand close together and are both fully in frame. "
+        "No text, no letters, no logos anywhere."
+    ),
+    "gpu-dragon": (
+        "An original character: a smug chubby dragon with dark scales and a "
+        "few glowing green markings, curled up asleep with a satisfied grin "
+        "on top of a tight heaped pile of plain generic computer graphics "
+        "cards with cooling fans, hoarded like treasure. The cards are blank "
+        "dark boxes with small glowing green lights, with no brand marks, no "
+        "logos, no labels, no text, no letters anywhere. The dragon and its "
+        "pile form one compact rounded shape, fully in frame."
+    ),
+    "smiley-mask": (
+        "An original creature: a huge amorphous cosmic blob monster made of "
+        "dark purple and teal flesh, covered in many glowing eyes of different "
+        "sizes, with a few short tentacles. Its two front tentacles hold up a "
+        "tiny plain round yellow mask with a simple cheerful smiling face in "
+        "front of itself. Eerie but faintly comic. Compact rounded silhouette, "
+        "fully in frame. No text, no letters, no logos."
+    ),
+    "all-fine": (
+        "An original character: a calm grey tabby CAT (not a dog) sitting "
+        "upright on an office chair at a small desk, holding a plain white "
+        "mug with no writing on it and calmly sipping coffee, eyes half "
+        "closed, perfectly relaxed. Directly behind and beside the cat are two "
+        "short computer server racks with bright orange flames and a little "
+        "smoke coming out of them. No hat. The cat, desk and racks sit close "
+        "together in one compact group, fully in frame. No text, no letters, "
+        "no logos, no words on the mug or anywhere else."
+    ),
 }
 
 NOT_CHARACTER = {"model-gauntlet"}
